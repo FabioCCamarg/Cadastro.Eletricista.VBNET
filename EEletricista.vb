@@ -5,12 +5,34 @@
 
     End Sub
 
-    Private Sub BtnNovoEle_Click(sender As Object, e As EventArgs) Handles BtnNovoEle.Click
+    Private Sub BtnEditarEle_Click(sender As Object, e As EventArgs) Handles BtnEditarEle.Click
         Me.Validate()
         Me.EletricistaBindingSource.EndEdit()
         Me.EletricistaTableAdapter.Update(Me.CadastroDataSet.Eletricista)
         Me.CadastroDataSet.AcceptChanges()
 
-        MessageBox.Show("Registro Atualizad! Feche e abra a janela novamente.", "Atualizado", MessageBoxButtons.OK, MessageBoxIcon.Exclamation)
+        MessageBox.Show("Registro Atualizado! Feche e abra a janela novamente", "Atualizado", MessageBoxButtons.OK, MessageBoxIcon.Exclamation)
+    End Sub
+
+    Private Sub BtnExcluirEle_Click(sender As Object, e As EventArgs) Handles BtnExcluirEle.Click
+        Me.Validate()
+        Me.EletricistaBindingSource.EndEdit()
+        Me.EletricistaTableAdapter.DeleteEletricista(ECodEle.Text)
+        Me.CadastroDataSet.AcceptChanges()
+
+        MessageBox.Show("Registro Excluido! Feche e abra a janela novamente", "Excluido", MessageBoxButtons.OK, MessageBoxIcon.Asterisk)
+    End Sub
+
+    Private Sub BtnSairEle_Click(sender As Object, e As EventArgs) Handles BtnSairEle.Click
+        Close()
     End Sub
 End Class
+
+
+
+
+
+
+
+
+

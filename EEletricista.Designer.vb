@@ -28,11 +28,13 @@ Partial Class EEletricista
         Me.Label11 = New System.Windows.Forms.Label()
         Me.Label10 = New System.Windows.Forms.Label()
         Me.Label9 = New System.Windows.Forms.Label()
-        Me.BtnLimparEle = New System.Windows.Forms.Button()
-        Me.BtnNovoEle = New System.Windows.Forms.Button()
+        Me.BtnSairEle = New System.Windows.Forms.Button()
+        Me.BtnEditarEle = New System.Windows.Forms.Button()
         Me.RichTextBox1 = New System.Windows.Forms.RichTextBox()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
         Me.ECodEle = New System.Windows.Forms.TextBox()
+        Me.EletricistaBindingSource = New System.Windows.Forms.BindingSource(Me.components)
+        Me.CadastroDataSet = New Eletricista.CadastroDataSet()
         Me.Label13 = New System.Windows.Forms.Label()
         Me.EPhone2Ele = New System.Windows.Forms.MaskedTextBox()
         Me.EPhone1Ele = New System.Windows.Forms.MaskedTextBox()
@@ -51,26 +53,22 @@ Partial Class EEletricista
         Me.Label2 = New System.Windows.Forms.Label()
         Me.Label1 = New System.Windows.Forms.Label()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
-        Me.BtnSalvarEle = New System.Windows.Forms.Button()
-        Me.EletricistaBindingSource = New System.Windows.Forms.BindingSource(Me.components)
-        Me.CadastroDataSet = New Eletricista.CadastroDataSet()
+        Me.BtnExcluirEle = New System.Windows.Forms.Button()
         Me.EletricistaTableAdapter = New Eletricista.CadastroDataSetTableAdapters.EletricistaTableAdapter()
         Me.BindingNavigator = New System.Windows.Forms.BindingNavigator(Me.components)
+        Me.BindingNavigatorCountItem = New System.Windows.Forms.ToolStripLabel()
         Me.BindingNavigatorMoveFirstItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorMovePreviousItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorSeparator = New System.Windows.Forms.ToolStripSeparator()
         Me.BindingNavigatorPositionItem = New System.Windows.Forms.ToolStripTextBox()
-        Me.BindingNavigatorCountItem = New System.Windows.Forms.ToolStripLabel()
         Me.BindingNavigatorSeparator1 = New System.Windows.Forms.ToolStripSeparator()
         Me.BindingNavigatorMoveNextItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorMoveLastItem = New System.Windows.Forms.ToolStripButton()
         Me.BindingNavigatorSeparator2 = New System.Windows.Forms.ToolStripSeparator()
-        Me.BindingNavigatorAddNewItem = New System.Windows.Forms.ToolStripButton()
-        Me.BindingNavigatorDeleteItem = New System.Windows.Forms.ToolStripButton()
         Me.GroupBox1.SuspendLayout()
-        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.EletricistaBindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.CadastroDataSet, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.BindingNavigator, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.BindingNavigator.SuspendLayout()
         Me.SuspendLayout()
@@ -112,29 +110,29 @@ Partial Class EEletricista
         Me.Label9.TabIndex = 17
         Me.Label9.Text = "Editar"
         '
-        'BtnLimparEle
+        'BtnSairEle
         '
-        Me.BtnLimparEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.BtnLimparEle.Font = New System.Drawing.Font("Webdings", 20.0!)
-        Me.BtnLimparEle.ForeColor = System.Drawing.SystemColors.HotTrack
-        Me.BtnLimparEle.Location = New System.Drawing.Point(851, 190)
-        Me.BtnLimparEle.Name = "BtnLimparEle"
-        Me.BtnLimparEle.Size = New System.Drawing.Size(48, 45)
-        Me.BtnLimparEle.TabIndex = 16
-        Me.BtnLimparEle.Text = "Ó"
-        Me.BtnLimparEle.UseVisualStyleBackColor = True
+        Me.BtnSairEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.BtnSairEle.Font = New System.Drawing.Font("Webdings", 20.0!)
+        Me.BtnSairEle.ForeColor = System.Drawing.SystemColors.HotTrack
+        Me.BtnSairEle.Location = New System.Drawing.Point(851, 190)
+        Me.BtnSairEle.Name = "BtnSairEle"
+        Me.BtnSairEle.Size = New System.Drawing.Size(48, 45)
+        Me.BtnSairEle.TabIndex = 16
+        Me.BtnSairEle.Text = "Ó"
+        Me.BtnSairEle.UseVisualStyleBackColor = True
         '
-        'BtnNovoEle
+        'BtnEditarEle
         '
-        Me.BtnNovoEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.BtnNovoEle.Font = New System.Drawing.Font("Wingdings", 20.0!)
-        Me.BtnNovoEle.ForeColor = System.Drawing.SystemColors.HotTrack
-        Me.BtnNovoEle.Location = New System.Drawing.Point(851, 48)
-        Me.BtnNovoEle.Name = "BtnNovoEle"
-        Me.BtnNovoEle.Size = New System.Drawing.Size(48, 54)
-        Me.BtnNovoEle.TabIndex = 14
-        Me.BtnNovoEle.Text = "?"
-        Me.BtnNovoEle.UseVisualStyleBackColor = True
+        Me.BtnEditarEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.BtnEditarEle.Font = New System.Drawing.Font("Wingdings", 20.0!)
+        Me.BtnEditarEle.ForeColor = System.Drawing.SystemColors.HotTrack
+        Me.BtnEditarEle.Location = New System.Drawing.Point(851, 48)
+        Me.BtnEditarEle.Name = "BtnEditarEle"
+        Me.BtnEditarEle.Size = New System.Drawing.Size(48, 54)
+        Me.BtnEditarEle.TabIndex = 14
+        Me.BtnEditarEle.Text = "?"
+        Me.BtnEditarEle.UseVisualStyleBackColor = True
         '
         'RichTextBox1
         '
@@ -181,6 +179,16 @@ Partial Class EEletricista
         Me.ECodEle.Name = "ECodEle"
         Me.ECodEle.Size = New System.Drawing.Size(41, 22)
         Me.ECodEle.TabIndex = 16
+        '
+        'EletricistaBindingSource
+        '
+        Me.EletricistaBindingSource.DataMember = "Eletricista"
+        Me.EletricistaBindingSource.DataSource = Me.CadastroDataSet
+        '
+        'CadastroDataSet
+        '
+        Me.CadastroDataSet.DataSetName = "CadastroDataSet"
+        Me.CadastroDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema
         '
         'Label13
         '
@@ -341,27 +349,17 @@ Partial Class EEletricista
         Me.PictureBox1.TabIndex = 11
         Me.PictureBox1.TabStop = False
         '
-        'BtnSalvarEle
+        'BtnExcluirEle
         '
-        Me.BtnSalvarEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
-        Me.BtnSalvarEle.Font = New System.Drawing.Font("Webdings", 20.0!)
-        Me.BtnSalvarEle.ForeColor = System.Drawing.SystemColors.HotTrack
-        Me.BtnSalvarEle.Location = New System.Drawing.Point(851, 124)
-        Me.BtnSalvarEle.Name = "BtnSalvarEle"
-        Me.BtnSalvarEle.Size = New System.Drawing.Size(48, 47)
-        Me.BtnSalvarEle.TabIndex = 15
-        Me.BtnSalvarEle.Text = "?"
-        Me.BtnSalvarEle.UseVisualStyleBackColor = True
-        '
-        'EletricistaBindingSource
-        '
-        Me.EletricistaBindingSource.DataMember = "Eletricista"
-        Me.EletricistaBindingSource.DataSource = Me.CadastroDataSet
-        '
-        'CadastroDataSet
-        '
-        Me.CadastroDataSet.DataSetName = "CadastroDataSet"
-        Me.CadastroDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema
+        Me.BtnExcluirEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
+        Me.BtnExcluirEle.Font = New System.Drawing.Font("Webdings", 20.0!)
+        Me.BtnExcluirEle.ForeColor = System.Drawing.SystemColors.HotTrack
+        Me.BtnExcluirEle.Location = New System.Drawing.Point(851, 124)
+        Me.BtnExcluirEle.Name = "BtnExcluirEle"
+        Me.BtnExcluirEle.Size = New System.Drawing.Size(48, 47)
+        Me.BtnExcluirEle.TabIndex = 15
+        Me.BtnExcluirEle.Text = "?"
+        Me.BtnExcluirEle.UseVisualStyleBackColor = True
         '
         'EletricistaTableAdapter
         '
@@ -369,12 +367,12 @@ Partial Class EEletricista
         '
         'BindingNavigator
         '
-        Me.BindingNavigator.AddNewItem = Me.BindingNavigatorAddNewItem
+        Me.BindingNavigator.AddNewItem = Nothing
         Me.BindingNavigator.BindingSource = Me.EletricistaBindingSource
         Me.BindingNavigator.CountItem = Me.BindingNavigatorCountItem
-        Me.BindingNavigator.DeleteItem = Me.BindingNavigatorDeleteItem
+        Me.BindingNavigator.DeleteItem = Nothing
         Me.BindingNavigator.ImageScalingSize = New System.Drawing.Size(20, 20)
-        Me.BindingNavigator.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BindingNavigatorMoveFirstItem, Me.BindingNavigatorMovePreviousItem, Me.BindingNavigatorSeparator, Me.BindingNavigatorPositionItem, Me.BindingNavigatorCountItem, Me.BindingNavigatorSeparator1, Me.BindingNavigatorMoveNextItem, Me.BindingNavigatorMoveLastItem, Me.BindingNavigatorSeparator2, Me.BindingNavigatorAddNewItem, Me.BindingNavigatorDeleteItem})
+        Me.BindingNavigator.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BindingNavigatorMoveFirstItem, Me.BindingNavigatorMovePreviousItem, Me.BindingNavigatorSeparator, Me.BindingNavigatorPositionItem, Me.BindingNavigatorCountItem, Me.BindingNavigatorSeparator1, Me.BindingNavigatorMoveNextItem, Me.BindingNavigatorMoveLastItem, Me.BindingNavigatorSeparator2})
         Me.BindingNavigator.Location = New System.Drawing.Point(0, 0)
         Me.BindingNavigator.MoveFirstItem = Me.BindingNavigatorMoveFirstItem
         Me.BindingNavigator.MoveLastItem = Me.BindingNavigatorMoveLastItem
@@ -385,6 +383,13 @@ Partial Class EEletricista
         Me.BindingNavigator.Size = New System.Drawing.Size(920, 27)
         Me.BindingNavigator.TabIndex = 21
         Me.BindingNavigator.Text = "BindingNavigator1"
+        '
+        'BindingNavigatorCountItem
+        '
+        Me.BindingNavigatorCountItem.Name = "BindingNavigatorCountItem"
+        Me.BindingNavigatorCountItem.Size = New System.Drawing.Size(45, 24)
+        Me.BindingNavigatorCountItem.Text = "of {0}"
+        Me.BindingNavigatorCountItem.ToolTipText = "Total number of items"
         '
         'BindingNavigatorMoveFirstItem
         '
@@ -419,16 +424,9 @@ Partial Class EEletricista
         Me.BindingNavigatorPositionItem.Text = "0"
         Me.BindingNavigatorPositionItem.ToolTipText = "Current position"
         '
-        'BindingNavigatorCountItem
-        '
-        Me.BindingNavigatorCountItem.Name = "BindingNavigatorCountItem"
-        Me.BindingNavigatorCountItem.Size = New System.Drawing.Size(45, 24)
-        Me.BindingNavigatorCountItem.Text = "of {0}"
-        Me.BindingNavigatorCountItem.ToolTipText = "Total number of items"
-        '
         'BindingNavigatorSeparator1
         '
-        Me.BindingNavigatorSeparator1.Name = "BindingNavigatorSeparator"
+        Me.BindingNavigatorSeparator1.Name = "BindingNavigatorSeparator1"
         Me.BindingNavigatorSeparator1.Size = New System.Drawing.Size(6, 27)
         '
         'BindingNavigatorMoveNextItem
@@ -451,28 +449,8 @@ Partial Class EEletricista
         '
         'BindingNavigatorSeparator2
         '
-        Me.BindingNavigatorSeparator2.Name = "BindingNavigatorSeparator"
+        Me.BindingNavigatorSeparator2.Name = "BindingNavigatorSeparator2"
         Me.BindingNavigatorSeparator2.Size = New System.Drawing.Size(6, 27)
-        '
-        'BindingNavigatorAddNewItem
-        '
-        Me.BindingNavigatorAddNewItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.BindingNavigatorAddNewItem.Enabled = False
-        Me.BindingNavigatorAddNewItem.Image = CType(resources.GetObject("BindingNavigatorAddNewItem.Image"), System.Drawing.Image)
-        Me.BindingNavigatorAddNewItem.Name = "BindingNavigatorAddNewItem"
-        Me.BindingNavigatorAddNewItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorAddNewItem.Size = New System.Drawing.Size(29, 24)
-        Me.BindingNavigatorAddNewItem.Text = "Add new"
-        '
-        'BindingNavigatorDeleteItem
-        '
-        Me.BindingNavigatorDeleteItem.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image
-        Me.BindingNavigatorDeleteItem.Enabled = False
-        Me.BindingNavigatorDeleteItem.Image = CType(resources.GetObject("BindingNavigatorDeleteItem.Image"), System.Drawing.Image)
-        Me.BindingNavigatorDeleteItem.Name = "BindingNavigatorDeleteItem"
-        Me.BindingNavigatorDeleteItem.RightToLeftAutoMirrorImage = True
-        Me.BindingNavigatorDeleteItem.Size = New System.Drawing.Size(29, 24)
-        Me.BindingNavigatorDeleteItem.Text = "Delete"
         '
         'EEletricista
         '
@@ -480,14 +458,15 @@ Partial Class EEletricista
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
         Me.ClientSize = New System.Drawing.Size(920, 284)
+        Me.ControlBox = False
         Me.Controls.Add(Me.BindingNavigator)
         Me.Controls.Add(Me.Label12)
         Me.Controls.Add(Me.Label11)
         Me.Controls.Add(Me.Label10)
         Me.Controls.Add(Me.Label9)
-        Me.Controls.Add(Me.BtnLimparEle)
-        Me.Controls.Add(Me.BtnSalvarEle)
-        Me.Controls.Add(Me.BtnNovoEle)
+        Me.Controls.Add(Me.BtnSairEle)
+        Me.Controls.Add(Me.BtnExcluirEle)
+        Me.Controls.Add(Me.BtnEditarEle)
         Me.Controls.Add(Me.RichTextBox1)
         Me.Controls.Add(Me.GroupBox1)
         Me.Controls.Add(Me.PictureBox1)
@@ -499,9 +478,9 @@ Partial Class EEletricista
         Me.Text = "Alterar Cadastro"
         Me.GroupBox1.ResumeLayout(False)
         Me.GroupBox1.PerformLayout()
-        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.EletricistaBindingSource, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.CadastroDataSet, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.BindingNavigator, System.ComponentModel.ISupportInitialize).EndInit()
         Me.BindingNavigator.ResumeLayout(False)
         Me.BindingNavigator.PerformLayout()
@@ -514,8 +493,8 @@ Partial Class EEletricista
     Friend WithEvents Label11 As Label
     Friend WithEvents Label10 As Label
     Friend WithEvents Label9 As Label
-    Friend WithEvents BtnLimparEle As Button
-    Friend WithEvents BtnNovoEle As Button
+    Friend WithEvents BtnSairEle As Button
+    Friend WithEvents BtnEditarEle As Button
     Friend WithEvents RichTextBox1 As RichTextBox
     Friend WithEvents GroupBox1 As GroupBox
     Friend WithEvents EPhone2Ele As MaskedTextBox
@@ -535,16 +514,14 @@ Partial Class EEletricista
     Friend WithEvents Label2 As Label
     Friend WithEvents Label1 As Label
     Friend WithEvents PictureBox1 As PictureBox
-    Friend WithEvents BtnSalvarEle As Button
+    Friend WithEvents BtnExcluirEle As Button
     Friend WithEvents ECodEle As TextBox
     Friend WithEvents Label13 As Label
     Friend WithEvents EletricistaBindingSource As BindingSource
     Friend WithEvents CadastroDataSet As CadastroDataSet
     Friend WithEvents EletricistaTableAdapter As CadastroDataSetTableAdapters.EletricistaTableAdapter
     Friend WithEvents BindingNavigator As BindingNavigator
-    Friend WithEvents BindingNavigatorAddNewItem As ToolStripButton
     Friend WithEvents BindingNavigatorCountItem As ToolStripLabel
-    Friend WithEvents BindingNavigatorDeleteItem As ToolStripButton
     Friend WithEvents BindingNavigatorMoveFirstItem As ToolStripButton
     Friend WithEvents BindingNavigatorMovePreviousItem As ToolStripButton
     Friend WithEvents BindingNavigatorSeparator As ToolStripSeparator
