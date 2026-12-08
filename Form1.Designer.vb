@@ -56,13 +56,13 @@ Partial Class Form1
         Me.Label10 = New System.Windows.Forms.Label()
         Me.Label11 = New System.Windows.Forms.Label()
         Me.Label12 = New System.Windows.Forms.Label()
-        Me.BindingSource = New System.Windows.Forms.BindingSource(Me.components)
+        Me.EletricistaBindingSource = New System.Windows.Forms.BindingSource(Me.components)
         Me.CadastroDataSet = New Eletricista.CadastroDataSet()
         Me.EletricistaTableAdapter = New Eletricista.CadastroDataSetTableAdapters.EletricistaTableAdapter()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.MenuStrip1.SuspendLayout()
         Me.GroupBox1.SuspendLayout()
-        CType(Me.BindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.EletricistaBindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
         CType(Me.CadastroDataSet, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
@@ -304,6 +304,7 @@ Partial Class Form1
         '
         'BtnSalvarEle
         '
+        Me.BtnSalvarEle.Enabled = False
         Me.BtnSalvarEle.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.BtnSalvarEle.Font = New System.Drawing.Font("Wingdings", 20.0!)
         Me.BtnSalvarEle.ForeColor = System.Drawing.SystemColors.HotTrack
@@ -363,10 +364,10 @@ Partial Class Form1
         Me.Label12.TabIndex = 10
         Me.Label12.Text = "Cadastro de Consultores"
         '
-        'BindingSource
+        'EletricistaBindingSource
         '
-        Me.BindingSource.DataMember = "Eletricista"
-        Me.BindingSource.DataSource = Me.CadastroDataSet
+        Me.EletricistaBindingSource.DataMember = "Eletricista"
+        Me.EletricistaBindingSource.DataSource = Me.CadastroDataSet
         '
         'CadastroDataSet
         '
@@ -405,7 +406,7 @@ Partial Class Form1
         Me.MenuStrip1.PerformLayout()
         Me.GroupBox1.ResumeLayout(False)
         Me.GroupBox1.PerformLayout()
-        CType(Me.BindingSource, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.EletricistaBindingSource, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.CadastroDataSet, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
@@ -444,7 +445,7 @@ Partial Class Form1
     Friend WithEvents EletricistaToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CodEle As TextBox
     Friend WithEvents Label13 As Label
-    Friend WithEvents BindingSource As BindingSource
+    Friend WithEvents EletricistaBindingSource As BindingSource
     Friend WithEvents CadastroDataSet As CadastroDataSet
     Friend WithEvents EletricistaTableAdapter As CadastroDataSetTableAdapters.EletricistaTableAdapter
 End Class
