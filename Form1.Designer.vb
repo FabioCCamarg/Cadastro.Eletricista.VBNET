@@ -22,6 +22,7 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
+        Me.components = New System.ComponentModel.Container()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form1))
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
@@ -55,9 +56,14 @@ Partial Class Form1
         Me.Label10 = New System.Windows.Forms.Label()
         Me.Label11 = New System.Windows.Forms.Label()
         Me.Label12 = New System.Windows.Forms.Label()
+        Me.BindingSource = New System.Windows.Forms.BindingSource(Me.components)
+        Me.CadastroDataSet = New Eletricista.CadastroDataSet()
+        Me.EletricistaTableAdapter = New Eletricista.CadastroDataSetTableAdapters.EletricistaTableAdapter()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.MenuStrip1.SuspendLayout()
         Me.GroupBox1.SuspendLayout()
+        CType(Me.BindingSource, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.CadastroDataSet, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
         'PictureBox1
@@ -76,26 +82,26 @@ Partial Class Form1
         Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.EditarConsultorToolStripMenuItem, Me.RelatórioToolStripMenuItem, Me.EletricistaToolStripMenuItem})
         Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
         Me.MenuStrip1.Name = "MenuStrip1"
-        Me.MenuStrip1.Size = New System.Drawing.Size(1146, 38)
+        Me.MenuStrip1.Size = New System.Drawing.Size(917, 28)
         Me.MenuStrip1.TabIndex = 1
         Me.MenuStrip1.Text = "MenuStrip1"
         '
         'EditarConsultorToolStripMenuItem
         '
         Me.EditarConsultorToolStripMenuItem.Name = "EditarConsultorToolStripMenuItem"
-        Me.EditarConsultorToolStripMenuItem.Size = New System.Drawing.Size(129, 34)
+        Me.EditarConsultorToolStripMenuItem.Size = New System.Drawing.Size(129, 24)
         Me.EditarConsultorToolStripMenuItem.Text = "Editar Consultor"
         '
         'RelatórioToolStripMenuItem
         '
         Me.RelatórioToolStripMenuItem.Name = "RelatórioToolStripMenuItem"
-        Me.RelatórioToolStripMenuItem.Size = New System.Drawing.Size(84, 34)
+        Me.RelatórioToolStripMenuItem.Size = New System.Drawing.Size(84, 24)
         Me.RelatórioToolStripMenuItem.Text = "Relatório"
         '
         'EletricistaToolStripMenuItem
         '
         Me.EletricistaToolStripMenuItem.Name = "EletricistaToolStripMenuItem"
-        Me.EletricistaToolStripMenuItem.Size = New System.Drawing.Size(87, 34)
+        Me.EletricistaToolStripMenuItem.Size = New System.Drawing.Size(87, 24)
         Me.EletricistaToolStripMenuItem.Text = "Eletricista"
         '
         'GroupBox1
@@ -357,6 +363,20 @@ Partial Class Form1
         Me.Label12.TabIndex = 10
         Me.Label12.Text = "Cadastro de Consultores"
         '
+        'BindingSource
+        '
+        Me.BindingSource.DataMember = "Eletricista"
+        Me.BindingSource.DataSource = Me.CadastroDataSet
+        '
+        'CadastroDataSet
+        '
+        Me.CadastroDataSet.DataSetName = "CadastroDataSet"
+        Me.CadastroDataSet.SchemaSerializationMode = System.Data.SchemaSerializationMode.IncludeSchema
+        '
+        'EletricistaTableAdapter
+        '
+        Me.EletricistaTableAdapter.ClearBeforeFill = True
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
@@ -385,6 +405,8 @@ Partial Class Form1
         Me.MenuStrip1.PerformLayout()
         Me.GroupBox1.ResumeLayout(False)
         Me.GroupBox1.PerformLayout()
+        CType(Me.BindingSource, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.CadastroDataSet, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -422,4 +444,7 @@ Partial Class Form1
     Friend WithEvents EletricistaToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CodEle As TextBox
     Friend WithEvents Label13 As Label
+    Friend WithEvents BindingSource As BindingSource
+    Friend WithEvents CadastroDataSet As CadastroDataSet
+    Friend WithEvents EletricistaTableAdapter As CadastroDataSetTableAdapters.EletricistaTableAdapter
 End Class
