@@ -29,6 +29,8 @@ Partial Class Form1
         Me.RelatórioToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.EletricistaToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
+        Me.CodEle = New System.Windows.Forms.TextBox()
+        Me.Label13 = New System.Windows.Forms.Label()
         Me.Phone2Ele = New System.Windows.Forms.MaskedTextBox()
         Me.Phone1Ele = New System.Windows.Forms.MaskedTextBox()
         Me.CNPJEle = New System.Windows.Forms.MaskedTextBox()
@@ -74,30 +76,32 @@ Partial Class Form1
         Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.EditarConsultorToolStripMenuItem, Me.RelatórioToolStripMenuItem, Me.EletricistaToolStripMenuItem})
         Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
         Me.MenuStrip1.Name = "MenuStrip1"
-        Me.MenuStrip1.Size = New System.Drawing.Size(917, 28)
+        Me.MenuStrip1.Size = New System.Drawing.Size(1146, 38)
         Me.MenuStrip1.TabIndex = 1
         Me.MenuStrip1.Text = "MenuStrip1"
         '
         'EditarConsultorToolStripMenuItem
         '
         Me.EditarConsultorToolStripMenuItem.Name = "EditarConsultorToolStripMenuItem"
-        Me.EditarConsultorToolStripMenuItem.Size = New System.Drawing.Size(129, 24)
+        Me.EditarConsultorToolStripMenuItem.Size = New System.Drawing.Size(129, 34)
         Me.EditarConsultorToolStripMenuItem.Text = "Editar Consultor"
         '
         'RelatórioToolStripMenuItem
         '
         Me.RelatórioToolStripMenuItem.Name = "RelatórioToolStripMenuItem"
-        Me.RelatórioToolStripMenuItem.Size = New System.Drawing.Size(84, 24)
+        Me.RelatórioToolStripMenuItem.Size = New System.Drawing.Size(84, 34)
         Me.RelatórioToolStripMenuItem.Text = "Relatório"
         '
         'EletricistaToolStripMenuItem
         '
         Me.EletricistaToolStripMenuItem.Name = "EletricistaToolStripMenuItem"
-        Me.EletricistaToolStripMenuItem.Size = New System.Drawing.Size(87, 24)
+        Me.EletricistaToolStripMenuItem.Size = New System.Drawing.Size(87, 34)
         Me.EletricistaToolStripMenuItem.Text = "Eletricista"
         '
         'GroupBox1
         '
+        Me.GroupBox1.Controls.Add(Me.CodEle)
+        Me.GroupBox1.Controls.Add(Me.Label13)
         Me.GroupBox1.Controls.Add(Me.Phone2Ele)
         Me.GroupBox1.Controls.Add(Me.Phone1Ele)
         Me.GroupBox1.Controls.Add(Me.CNPJEle)
@@ -121,6 +125,23 @@ Partial Class Form1
         Me.GroupBox1.TabStop = False
         Me.GroupBox1.Text = "Eletricista"
         Me.GroupBox1.UseCompatibleTextRendering = True
+        '
+        'CodEle
+        '
+        Me.CodEle.Enabled = False
+        Me.CodEle.Location = New System.Drawing.Point(51, 16)
+        Me.CodEle.Name = "CodEle"
+        Me.CodEle.Size = New System.Drawing.Size(49, 22)
+        Me.CodEle.TabIndex = 16
+        '
+        'Label13
+        '
+        Me.Label13.AutoSize = True
+        Me.Label13.Location = New System.Drawing.Point(12, 22)
+        Me.Label13.Name = "Label13"
+        Me.Label13.Size = New System.Drawing.Size(35, 16)
+        Me.Label13.TabIndex = 15
+        Me.Label13.Text = "Cod."
         '
         'Phone2Ele
         '
@@ -231,9 +252,9 @@ Partial Class Form1
         '
         'NomeEle
         '
-        Me.NomeEle.Location = New System.Drawing.Point(75, 16)
+        Me.NomeEle.Location = New System.Drawing.Point(168, 16)
         Me.NomeEle.Name = "NomeEle"
-        Me.NomeEle.Size = New System.Drawing.Size(279, 22)
+        Me.NomeEle.Size = New System.Drawing.Size(186, 22)
         Me.NomeEle.TabIndex = 2
         '
         'Label2
@@ -248,7 +269,7 @@ Partial Class Form1
         'Label1
         '
         Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(24, 18)
+        Me.Label1.Location = New System.Drawing.Point(118, 18)
         Me.Label1.Name = "Label1"
         Me.Label1.Size = New System.Drawing.Size(44, 16)
         Me.Label1.TabIndex = 0
@@ -340,6 +361,7 @@ Partial Class Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
         Me.ClientSize = New System.Drawing.Size(917, 275)
         Me.Controls.Add(Me.Label12)
         Me.Controls.Add(Me.Label11)
@@ -356,6 +378,7 @@ Partial Class Form1
         Me.MaximizeBox = False
         Me.Name = "Form1"
         Me.ShowIcon = False
+        Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "Cadastro de Profissional"
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).EndInit()
         Me.MenuStrip1.ResumeLayout(False)
@@ -397,4 +420,6 @@ Partial Class Form1
     Friend WithEvents Label11 As Label
     Friend WithEvents Label12 As Label
     Friend WithEvents EletricistaToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents CodEle As TextBox
+    Friend WithEvents Label13 As Label
 End Class
