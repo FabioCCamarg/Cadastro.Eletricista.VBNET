@@ -28,7 +28,6 @@ Partial Class Form1
         Me.MenuStrip1 = New System.Windows.Forms.MenuStrip()
         Me.EditarConsultorToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.RelatórioToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
-        Me.EletricistaToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
         Me.CodEle = New System.Windows.Forms.TextBox()
         Me.Label13 = New System.Windows.Forms.Label()
@@ -59,6 +58,7 @@ Partial Class Form1
         Me.EletricistaBindingSource = New System.Windows.Forms.BindingSource(Me.components)
         Me.CadastroDataSet = New Eletricista.CadastroDataSet()
         Me.EletricistaTableAdapter = New Eletricista.CadastroDataSetTableAdapters.EletricistaTableAdapter()
+        Me.EletricistaToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         CType(Me.PictureBox1, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.MenuStrip1.SuspendLayout()
         Me.GroupBox1.SuspendLayout()
@@ -97,12 +97,6 @@ Partial Class Form1
         Me.RelatórioToolStripMenuItem.Name = "RelatórioToolStripMenuItem"
         Me.RelatórioToolStripMenuItem.Size = New System.Drawing.Size(84, 24)
         Me.RelatórioToolStripMenuItem.Text = "Relatório"
-        '
-        'EletricistaToolStripMenuItem
-        '
-        Me.EletricistaToolStripMenuItem.Name = "EletricistaToolStripMenuItem"
-        Me.EletricistaToolStripMenuItem.Size = New System.Drawing.Size(87, 24)
-        Me.EletricistaToolStripMenuItem.Text = "Eletricista"
         '
         'GroupBox1
         '
@@ -378,6 +372,12 @@ Partial Class Form1
         '
         Me.EletricistaTableAdapter.ClearBeforeFill = True
         '
+        'EletricistaToolStripMenuItem
+        '
+        Me.EletricistaToolStripMenuItem.Name = "EletricistaToolStripMenuItem"
+        Me.EletricistaToolStripMenuItem.Size = New System.Drawing.Size(87, 24)
+        Me.EletricistaToolStripMenuItem.Text = "Eletricista"
+        '
         'Form1
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
@@ -442,10 +442,10 @@ Partial Class Form1
     Friend WithEvents Label10 As Label
     Friend WithEvents Label11 As Label
     Friend WithEvents Label12 As Label
-    Friend WithEvents EletricistaToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents CodEle As TextBox
     Friend WithEvents Label13 As Label
     Friend WithEvents EletricistaBindingSource As BindingSource
     Friend WithEvents CadastroDataSet As CadastroDataSet
     Friend WithEvents EletricistaTableAdapter As CadastroDataSetTableAdapters.EletricistaTableAdapter
+    Friend WithEvents EletricistaToolStripMenuItem As ToolStripMenuItem
 End Class
