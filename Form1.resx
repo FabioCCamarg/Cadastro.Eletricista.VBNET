@@ -6608,4 +6608,7 @@
   <data name="RichTextBox1.Text" xml:space="preserve">
     <value>Um eletricista é o profissional especializado em instalar, manter, inspecionar e reparar sistemas e equipamentos elétricos com segurança. Ele trabalha com fiação, quadros de distribuição, disjuntores, tomadas, painéis e máquinas elétricas em casas, prédios, indústrias, redes de energia ou veículos.</value>
   </data>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>79</value>
+  </metadata>
 </root>
