@@ -1,5 +1,4 @@
-﻿Imports System.Drawing.Text
-
+﻿
 Public Class Form1
     Private Sub EletricistaToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles EletricistaToolStripMenuItem.Click
         Dim Form = New EEletricista
@@ -9,7 +8,6 @@ Public Class Form1
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         'TODO: This line of code loads data into the 'CadastroDataSet.Eletricista' table. You can move, or remove it, as needed.
         Me.EletricistaTableAdapter.Fill(Me.CadastroDataSet.Eletricista)
-
     End Sub
 
     Private Sub BtnNovoEle_Click(sender As Object, e As EventArgs) Handles BtnNovoEle.Click
@@ -47,5 +45,10 @@ Public Class Form1
 
     Private Sub BtnLimparEle_Click(sender As Object, e As EventArgs) Handles BtnLimparEle.Click
         LimparEle()
+    End Sub
+
+    Private Sub RelatórioToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles RelatórioToolStripMenuItem.Click
+        Dim Form = New RelEletricista
+        Form.Show()
     End Sub
 End Class
